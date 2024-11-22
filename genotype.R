@@ -6,6 +6,8 @@ install.packages(pkg, repos = "http://cran.rstudio.com", dependencies = TRUE)
 library("poppr")
 
 # read microsatelite file
-file.name <- "monopop.csv"
+file.name <- "data/monopop.csv"
 monopop <- read.genalex(file.name)
+
+
 
